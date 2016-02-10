@@ -7,8 +7,11 @@ EDIT: These are all ideas, though possibly somewhat salvagable into other genres
 
 ## Game Mechanics
 
-### Game Mechanics - Two or three screens that loop top to bottom or right to left. 
-The creation of a parallax background. It should have a customizable speed triggerable by player position to speed up the scrolling and then slow it down again for dramatic effect or for an oncoming event. To be noted about positioning and why there is the need to have two or more identical(or not) maps, when the screen scrolls it's bound to end. When it does, the no longer visible map should warp back to the top to continue the cycle and make it flowing.
+### The creation of a parallax background
+Two or three screens that loop top to bottom or right to left. It should have a customizable speed triggerable by player position to speed up the scrolling and then slow it down again for dramatic effect or for an oncoming event. To be noted about positioning and why there is the need to have two or more identical(or not) maps, when the screen scrolls it's bound to end. When it does, the no longer visible map should warp back to the top to continue the cycle and make it flowing.
+
+### The multiplayer section
+An idea for the gameplay for this section would consist of the regular left to right or top to bottom gameplay but a possible invasion from another player occurs and whilst your ship is going left to right or top to bottom the other player does the same but your perspectives are mirrored.
 
 ***
 
@@ -21,14 +24,22 @@ Implement classes, meaning enemies that take more hits but has no other useful a
 When the enemies enter the screen it would be wise to give the player a moment to react to this, therefore making an aligned and aimed shot at the bad guy much easier. It would be fair, give a natural feeling and make the player feel more in control. But overdoing it would be reckless. On the other hand, an enemy class that has a smaller reaction time than others would be a great example of combination of these two subjects.
 
 ### "Treasure enemies"
-A hard miniboss-like enemy that's capable of taking hits, flying and shooting in patterns and quick at that too. Intended to test the daring player but should be avoided if possible by those not willing to take the risk. Therefore an implementation on avoidage for the miniboss would be wise, either through a flashing detection on the side of the screen when flewn to would despawn the boss. But if the player actually manages to defeat him then they would get a power-up!
+A hard miniboss-like enemy that's capable of taking hits, flying and shooting in patterns and quick at that too. Intended to test the daring player but should be avoided if possible by those not willing to take the risk. Therefore an implementation on avoidage for the miniboss would be wise, either through a flashing detection on the side of the screen when flewn to would despawn the boss. But if the player actually manages to defeat him then they would get a power-up! An example for a challenging flightpath is for the "treasure enemy" to swoop from side to side like a red devil from Ghosts and Goblins. This is the only moment where he is vulnerable but is also the most common spot for the player to take a hit.
 
 ***
 
-## Power-ups!
+## Power-ups
 
-### List of Power-ups!
-What would a Space Shooter be without Power-ups? Boring, that's what. So here is a list of possible and classic Power-ups!:
+### List of Power-ups
+What would a Space Shooter be without Power-ups? Boring, that's what. So here is a list of possible and classic Power-ups:
+* Faster Projectiles - speeds up the travel speed of your projectiles
+* Faster Firerate - speeds up your shots per minute ratio
+* Bigger Shots - Inflates your projectiles to be able to reach unaligned enemies or even take out several at a time
+* Speed Up - Making the player faster is mandatory for dodging tricky enemy projectiles (maybe a scripted event is at hand where the player is given the "Speed Up" Power-up to avoid a scripted barrage of enemies who shoot fast or in patterns
+* Shields - If dodging is not an option or the player just doens't want to take a hit, this shield would allow the player to take a fair amount of hits before fading
+* Cluster Shots - You can't hit your enemies then what you're missing is more projectiles. Cluster shots would mean having the player, for limited amounts of fires, flood the screen with projectiles that's good for you and bad for them.
 * 
+* 
+
 
 ***
