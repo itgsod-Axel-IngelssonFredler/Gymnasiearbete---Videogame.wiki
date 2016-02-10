@@ -8,7 +8,7 @@ EDIT: These are all ideas, though possibly somewhat salvagable into other genres
 ## Game Mechanics
 
 ### Game Mechanics - Two or three screens that loop top to bottom or right to left. 
-The creation of a parallax background. It should have a customizable speed triggerable by player position to speed up the scrolling and then slow it down again for dramatic effect or for an oncoming event.
+The creation of a parallax background. It should have a customizable speed triggerable by player position to speed up the scrolling and then slow it down again for dramatic effect or for an oncoming event. To be noted about positioning and why there is the need to have two or more identical(or not) maps, when the screen scrolls it's bound to end. When it does, the no longer visible map should warp back to the top to continue the cycle and make it flowing.
 
 ***
 
