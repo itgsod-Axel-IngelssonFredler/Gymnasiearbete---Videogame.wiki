@@ -17,10 +17,7 @@ An idea for the gameplay for this section would consist of the regular left to r
 The player needs a way to see how well he's doing or how close he is to the brink of being defeated. There's were the Heads-Up-Display and Health bar comes in. Here the player should be able to obsverve his point count, the current highscore, maybe even the number of enemies defeated, his health bar, possibly the number of the player if we ever implement a co-operative feature and lastly, how many lives that are left.
 
 ### Health bar
-
-
-### Player Position affecting enemy speed
-
+Sure the enemy can only take a number of hits. But how much does it hurt you to get hit by enemy ship hull or their lasers or their projectiles? You'd have to have a health bar to decide that. We'll also implement different damage values depending on what hit the player. For example, large enemy ship's hull should not deal as much damage as a small one's. A difficulty setting in the menu should be in conjunction with the health bar to allow you lower amounts of life on harder skill levels. That makes me think, should enemies have little tiny health bars or should that be too hard to implement?
 
 ###
 
@@ -31,11 +28,17 @@ The player needs a way to see how well he's doing or how close he is to the brin
 ### Enemies with varying hitpoints
 Implement classes, meaning enemies that take more hits but has no other useful abilities or useful haste or possibly lighter enemies that go faster, can fire projectiles at the player but could be destroyed much easier than previously stated bulwark class. This should go without saying, but said classes should be easily distinguishable from each other.
 
+### Number of enemies
+Since our game will not depend on the overwhelming number of enemies on the screen, we've compromised with a solution. Enemy ranks and classes seperable by shape and color is all you need. With this technique, the screen will be filled with 3 to 4 enemies at a time and still keep the game fun and challenging.
+
 ### React time
 When the enemies enter the screen it would be wise to give the player a moment to react to this, therefore making an aligned and aimed shot at the bad guy much easier. It would be fair, give a natural feeling and make the player feel more in control. But overdoing it would be reckless. On the other hand, an enemy class that has a smaller reaction time than others would be a great example of combination of these two subjects.
 
 ### "Treasure enemies"
 A hard miniboss-like enemy that's capable of taking hits, flying and shooting in patterns and quick at that too. Intended to test the daring player but should be avoided if possible by those not willing to take the risk. Therefore an implementation on avoidage for the miniboss would be wise, either through a flashing detection on the side of the screen when flewn to would despawn the boss. But if the player actually manages to defeat him then they would get a power-up! An example for a challenging flightpath is for the "treasure enemy" to swoop from side to side like a red devil from Ghosts and Goblins. This is the only moment where he is vulnerable but is also the most common spot for the player to take a hit.
+
+### Detection
+Having enemies and deciding their Artificial Intelligence (AI) is fine and all, but what if we put some Player Position Detectors or Plasitors as I'd like to call them. Ok no, if we had som PPDs then we could evolve said AI and come up with some really clever and complex results.
 
 ***
 
