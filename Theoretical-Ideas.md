@@ -35,7 +35,7 @@ Since our game will not depend on the overwhelming number of enemies on the scre
 When the enemies enter the screen it would be wise to give the player a moment to react to this, therefore making an aligned and aimed shot at the bad guy much easier. It would be fair, give a natural feeling and make the player feel more in control. But overdoing it would be reckless. On the other hand, an enemy class that has a smaller reaction time than others would be a great example of combination of these two subjects.
 
 ### "Treasure enemies"
-A hard miniboss-like enemy that's capable of taking hits, flying and shooting in patterns and quick at that too. Intended to test the daring player but should be avoided if possible by those not willing to take the risk. Therefore an implementation on avoidage for the miniboss would be wise, either through a flashing detection on the side of the screen when flewn to would despawn the boss. But if the player actually manages to defeat him then they would get a power-up! An example for a challenging flightpath is for the "treasure enemy" to swoop from side to side like a red devil from Ghosts and Goblins. This is the only moment where he is vulnerable but is also the most common spot for the player to take a hit.
+A hard miniboss-like enemy that's capable of taking hits, flying and shooting in patterns and quick at that too. Intended to test the daring player but should be avoided if possible by those not willing to take the risk. Therefore an implementation on avoidage for the miniboss would be wise, either through a flashing detection on the side of the screen when flewn to would despawn the boss. But if the player actually manages to defeat him then they would get a power-up! An example for a challenging flightpath is for the "treasure enemy" to swoop from side to side like a red devil from Ghosts and Goblins. This is the only moment where he is vulnerable but is also the most common spot for the player to take a hit. An idea is to have him peek up for a frame at the edge of the screen before swooping in. He should have a terrifying sound effect for that.
 
 ### Detection
 Having enemies and deciding their Artificial Intelligence (AI) is fine and all, but what if we put some Player Position Detectors or Plasitors as I'd like to call them. Ok no, if we had som PPDs then we could evolve said AI and come up with some really clever and complex results.
@@ -61,5 +61,15 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 * 1-ups/Extra Lives - Getting defeated is never fun and you gotta have more lives to back up that firepower of yours. We're actually uncertain if the 1-ups should be considered a Power-up at all. But then again, it's not out of the question that they're allowed a place as Power-up class. Then we'd hade Regular, Strong, and Lives, or something more catchy.
  
 * 
+
+***
+
+## Abilities?
+
+### Classes
+1ups and Power-ups are one thing, but what about the player itself? Should the player be allowed a class selection before playing and what would these classes have that differs them from each other? With a button one could shoot out a blazing shot with a wide trace of fire or maybe split into 4 other players to multiply the damage output. This would be beyond amazing.
+
+###
+
 
 ***
