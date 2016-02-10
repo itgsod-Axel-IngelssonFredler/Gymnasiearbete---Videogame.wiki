@@ -1,0 +1,2 @@
+## Ideas
+We have so many ideas in store but not the courage, methods or knowledge to know to implement them all. But they are being written down here to avoid having them being forgotten, which would be a shame. 
