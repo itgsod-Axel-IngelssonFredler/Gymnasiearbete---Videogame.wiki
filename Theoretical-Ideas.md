@@ -13,6 +13,17 @@ Two or three screens that loop top to bottom or right to left. It should have a 
 ### The multiplayer section
 An idea for the gameplay for this section would consist of the regular left to right or top to bottom gameplay but a possible invasion from another player occurs and whilst your ship is going left to right or top to bottom the other player does the same but your perspectives are mirrored.
 
+### HUD - Heads Up Display
+The player needs a way to see how well he's doing or how close he is to the brink of being defeated. There's were the Heads-Up-Display and Health bar comes in. Here the player should be able to obsverve his point count, the current highscore, maybe even the number of enemies defeated, his health bar, possibly the number of the player if we ever implement a co-operative feature and lastly, how many lives that are left.
+
+### Health bar
+
+
+### Player Position affecting enemy speed
+
+
+###
+
 ***
 
 ## Bad Guys
@@ -44,8 +55,8 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 
 * Cluster Shots - You can't hit your enemies then what you're missing is more projectiles. Cluster shots would mean having the player, for limited amounts of fires, flood the screen with projectiles that's good for you and bad for them.
 
+* 1-ups/Extra Lives - Getting defeated is never fun and you gotta have more lives to back up that firepower of yours. We're actually uncertain if the 1-ups should be considered a Power-up at all. But then again, it's not out of the question that they're allowed a place as Power-up class. Then we'd hade Regular, Strong, and Lives, or something more catchy.
+ 
 * 
-* 
-
 
 ***
