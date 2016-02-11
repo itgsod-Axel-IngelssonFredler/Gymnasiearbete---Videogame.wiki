@@ -38,7 +38,7 @@ When the enemies enter the screen it would be wise to give the player a moment t
 A hard miniboss-like enemy that's capable of taking hits, flying and shooting in patterns and quick at that too. Intended to test the daring player but should be avoided if possible by those not willing to take the risk. Therefore an implementation on avoidage for the miniboss would be wise, either through a flashing detection on the side of the screen when flewn to would despawn the boss. But if the player actually manages to defeat him then they would get a power-up! An example for a challenging flightpath is for the "treasure enemy" to swoop from side to side like a red devil from Ghosts and Goblins. This is the only moment where he is vulnerable but is also the most common spot for the player to take a hit. An idea is to have him peek up for a frame at the edge of the screen before swooping in. He should have a terrifying sound effect for that.
 
 ### Detection
-Having enemies and deciding their Artificial Intelligence (AI) is fine and all, but what if we put some Player Position Detectors or Plasitors as I'd like to call them. Ok no, if we had som PPDs then we could evolve said AI and come up with some really clever and complex results.
+Having enemies and deciding their Artificial Intelligence (AI) is fine and all, but what if we put some Player Position Detectors or Plasitors as I'd like to call them. Ok no, if we had som PPDs then we could evolve said AI and come up with some really clever and complex results. Also, since the map only has a set unchangable amount of position IDs, in order for scripted enemies to approach, one'd have to combine a position detector with a timer or simply just a timer for more common approaches.
 
 ***
 
