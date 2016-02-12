@@ -67,7 +67,7 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 ## Abilities?
 
 ### Classes
-1ups and Power-ups are one thing, but what about the player itself? Should the player be allowed a class selection before playing and what would these classes have that differs them from each other? With a button one could shoot out a blazing shot with a wide trace of fire or maybe split into 4 other players to multiply the damage output. This would be beyond amazing.
+1ups and Power-ups are one thing, but what about the player itself? Should the player be allowed a class selection before playing and what would these classes have that differs them from each other? With a button one could shoot out a blazing shot with a wide trace of fire or maybe split into 4 other players to multiply the damage output. This would be overdoing it by oh so much though.
 
 ###
 
