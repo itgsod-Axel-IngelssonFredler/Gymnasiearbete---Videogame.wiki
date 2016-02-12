@@ -19,6 +19,9 @@ The player needs a way to see how well he's doing or how close he is to the brin
 ### Health bar
 Sure the enemy can only take a number of hits. But how much does it hurt you to get hit by enemy ship hull or their lasers or their projectiles? You'd have to have a health bar to decide that. We'll also implement different damage values depending on what hit the player. For example, large enemy ship's hull should not deal as much damage as a small one's. A difficulty setting in the menu should be in conjunction with the health bar to allow you lower amounts of life on harder skill levels. That makes me think, should enemies have little tiny health bars or should that be too hard to implement?
 
+### Enemy Speed
+An idea to keep the gameplay challenging at all times, making the player have to break a sweat at every moment, would be to have the enemies have a divider element on their speed value dependant on the amount of enemies on screen. So when there is only one enemy, it shoots fast, flies faster and has projectiles even faster, but when there is a gang of 3 on screen then the speed is moderate and able to handle. An example to balance this feature would be to always have a band of enemies as the most common enemy event and have the intetionally harder enemies spawn alone.
+
 ###
 
 ***
