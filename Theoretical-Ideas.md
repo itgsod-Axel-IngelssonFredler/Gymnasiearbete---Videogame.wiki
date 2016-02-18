@@ -14,10 +14,10 @@ Two or three screens that loop top to bottom or right to left. It should have a 
 An idea for the gameplay for this section would consist of the regular left to right or top to bottom gameplay but a possible invasion from another player occurs and whilst your ship is going left to right or top to bottom the other player does the same but your perspectives are mirrored.
 
 ### HUD - Heads Up Display
-The player needs a way to see how well he's doing or how close he is to the brink of being defeated. There's were the Heads-Up-Display and Health bar comes in. Here the player should be able to obsverve his point count, the current highscore, maybe even the number of enemies defeated, his health bar, possibly the number of the player if we ever implement a co-operative feature and lastly, how many lives that are left.
+The player needs a way to see how well he's doing or how close he is to the brink of being defeated. That's where the Heads-Up-Display and Health bar comes in. Here the player should be able to obsverve his point count, the current highscore, maybe even the number of enemies defeated, his health bar, possibly the number of the player if we ever implement a co-operative feature and lastly, how many lives that are left.
 
 ### Health bar
-Sure the enemy can only take a number of hits. But how much does it hurt you to get hit by enemy ship hull or their lasers or their projectiles? You'd have to have a health bar to decide that. We'll also implement different damage values depending on what hit the player. For example, large enemy ship's hull should not deal as much damage as a small one's. A difficulty setting in the menu should be in conjunction with the health bar to allow you lower amounts of life on harder skill levels. That makes me think, should enemies have little tiny health bars or should that be too hard to implement?
+Sure the enemy can only take a number of hits. But how much does it hurt you to get hit by the enemy ship's hull or their lasers or their projectiles? You'd have to have a health bar to decide that. We'll also implement different damage values depending on what hit the player. For example, large enemy ship's hull should not deal as much damage as a small one's. A difficulty setting in the menu should be in conjunction with the health bar to allow you lower amounts of life on harder skill levels. That makes me think, should enemies have little tiny health bars or should that be too hard to implement?
 
 ### Enemy Speed
 An idea to keep the gameplay challenging at all times, making the player have to break a sweat at every moment, would be to have the enemies have a divider element on their speed value dependant on the amount of enemies on screen. So when there is only one enemy, it shoots fast, flies faster and has projectiles even faster, but when there is a gang of 3 on screen then the speed is moderate and able to handle. An example to balance this feature would be to always have a band of enemies as the most common enemy event and have the intetionally harder enemies spawn alone.
@@ -48,7 +48,7 @@ Having enemies and deciding their Artificial Intelligence (AI) is fine and all, 
 ## Power-ups
 
 ### List of Power-ups
-What would a Space Shooter be without Power-ups? Boring, that's what. Classes for the Power-ups is not completely out of the question incase some upgrades should be obtained later on in the game or after a certain point detection. they could be divided into "Regular Power-ups" and "Strong" or "Better Power-ups". So here is a list of possible and classic Power-ups:
+What would a Space Shooter be without Power-ups? Boring, that's what. Classes for the Power-ups is not completely out of the question incase some upgrades should be obtained later on in the game or after a certain point detection. They could be divided into "Regular Power-ups" and "Strong" or "Better Power-ups". So here is a list of possible and classic Power-ups:
 * Faster Projectiles - speeds up the travel speed of your projectiles
 
 * Faster Firerate - speeds up your shots per minute ratio
@@ -57,7 +57,7 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 
 * Speed Up - Making the player faster is mandatory for dodging tricky enemy projectiles (maybe a scripted event is at hand where the player is given the "Speed Up" Power-up to avoid a scripted barrage of enemies who shoot fast or in patterns
 
-* Shields - If dodging is not an option or the player just doens't want to take a hit, this shield would allow the player to take a fair amount of hits before fading
+* Shields - If dodging is not an option or the player just doesn't want to take a hit, this shield would allow the player to take a fair amount of hits before fading
 
 * Cluster Shots - You can't hit your enemies then what you're missing is more projectiles. Cluster shots would mean having the player, for limited amounts of fires, flood the screen with projectiles that's good for you and bad for them.
 
