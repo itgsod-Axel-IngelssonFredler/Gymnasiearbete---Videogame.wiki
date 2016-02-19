@@ -43,6 +43,8 @@ A hard miniboss-like enemy that's capable of taking hits, flying and shooting in
 ### Detection
 Having enemies and deciding their Artificial Intelligence (AI) is fine and all, but what if we put some Player Position Detectors or Plasitors as I'd like to call them. Ok no, if we had som PPDs then we could evolve said AI and come up with some really clever and complex results. Also, since the map only has a set unchangable amount of position IDs, in order for scripted enemies to approach, one'd have to combine a position detector with a timer or simply just a timer for more common approaches.
 
+When it comes to enemies' projectiles, they have a detection field in front of them. When the player is detected in their path, they shoot! But seeing as how we need more variation in enemy classes, let's have f.ex. red enemies that shoot projectiles in a straight path and blue enemies that shoots projectiles in an angled path.
+
 ***
 
 ## Power-ups
