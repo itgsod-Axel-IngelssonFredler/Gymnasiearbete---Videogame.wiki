@@ -1,4 +1,4 @@
-### **Fredrik:** Controls and Server Communication
+### **Fredrik:** Controls, Artificial Intelligence and Server Communication
 
 
 ***
