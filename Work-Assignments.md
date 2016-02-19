@@ -1,4 +1,5 @@
-### **Fredrik:** Controls, Artificial Intelligence and Server Communication
+AI = Artificial Intelligence
+### **Fredrik:** Controls, AI and Server Communication
 
 
 ***
@@ -7,4 +8,4 @@
 
 ***
 
-### **Axel:** HUD, Artificial Intelligence and Sprites
+### **Axel:** HUD, AI and Sprites
