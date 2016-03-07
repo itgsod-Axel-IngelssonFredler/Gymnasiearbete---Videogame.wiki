@@ -79,20 +79,20 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 1ups and Power-ups are one thing, but what about the player itself? Should the player be allowed a class selection before playing and what would these classes have that differs them from each other? With a button one could shoot out a blazing shot with a wide trace of fire or maybe split into 4 other players to multiply the damage output. This would be overdoing it by oh so much though.
 
 ### Axels Galna Ideer (BRAINSTORMING)
-Steampunk Skepp i Vietnam AF
-Time-travelling till medeltiden fantasy - flyga på mytiska djur AG
-Nordisk mytologi-shooter FG
-Renässans Shooter KASTAD
-Tie-fighters, de skjuter slipsar KASTAD
-Kamikazeplan som vapen KASTAD
-Andravärldskrigsamerikan som skjuter ner Kamikazepiloter från Nagasaki KASTAD
-När ens plan går sönder så kan man landa på på ett fiendeplan och hijack:a det för att få tillbaka ett liv. AFG
+* Steampunk Skepp i Vietnam AF
+* Time-travelling till medeltiden fantasy - flyga på mytiska djur AG
+* Nordisk mytologi-shooter FG
+* Renässans Shooter KASTAD
+* Tie-fighters, de skjuter slipsar KASTAD
+* Kamikazeplan som vapen KASTAD
+* Andravärldskrigsamerikan som skjuter ner Kamikazepiloter från Nagasaki KASTAD
+* När ens plan går sönder så kan man landa på på ett fiendeplan och hijack:a det för att få tillbaka ett liv. AFG
 
 ### Steampunk Skepp i Vietnam
 Namnförslag:
-1: Steampunk Napalm A
-2: Gears and Punks G
-3:  F
-4: Gears and Napalm AG
-5: 
+1. Steampunk Napalm A
+2. Gears and Punks G
+3.  F
+4. Gears and Napalm AG
+5. 
 ***
