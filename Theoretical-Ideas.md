@@ -94,5 +94,8 @@ Namnförslag:
 2. Gears and Punks G
 3.  F
 4. Gears and Napalm AG
-5. 
+5. Crackerworth's Incredible Flying Machine! IN VIETNAM!! G
+6. Crackerworth's Cambodia G
+7. Steampunk Napalm A
+8. 
 ***
