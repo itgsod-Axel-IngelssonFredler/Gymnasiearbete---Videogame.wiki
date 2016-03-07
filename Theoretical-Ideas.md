@@ -22,7 +22,11 @@ Sure the enemy can only take a number of hits. But how much does it hurt you to 
 ### Enemy Speed
 An idea to keep the gameplay challenging at all times, making the player have to break a sweat at every moment, would be to have the enemies have a divider element on their speed value dependant on the amount of enemies on screen. So when there is only one enemy, it shoots fast, flies faster and has projectiles even faster, but when there is a gang of 3 on screen then the speed is moderate and able to handle. An example to balance this feature would be to always have a band of enemies as the most common enemy event and have the intetionally harder enemies spawn alone.
 
-###
+### Enemy Weapons?
+I should be an possibility to acquire the weapons of the defeated special enemies. Since it would be too easy to just snag them and having a low drop chance would just be unfair, if they're disabled using the player's ability then the weapon is yours!
+
+### Online Matchmaking!
+Sure it might boring and repetitive with the same old enemies over and over. A seperate gamemode would enable a calming wave of enemies but with the slight chance of meeting an enemy player playing the same gamemode! Then there would be a stand-off against the two while both players seeing themselves at the bottom of the screen and seeing the enemy at the top. 
 
 ***
 
@@ -74,7 +78,21 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 ### Classes
 1ups and Power-ups are one thing, but what about the player itself? Should the player be allowed a class selection before playing and what would these classes have that differs them from each other? With a button one could shoot out a blazing shot with a wide trace of fire or maybe split into 4 other players to multiply the damage output. This would be overdoing it by oh so much though.
 
-###
+### Axels Galna Ideer (BRAINSTORMING)
+Steampunk Skepp i Vietnam AF
+Time-travelling till medeltiden fantasy - flyga på mytiska djur AG
+Nordisk mytologi-shooter FG
+Renässans Shooter KASTAD
+Tie-fighters, de skjuter slipsar KASTAD
+Kamikazeplan som vapen KASTAD
+Andravärldskrigsamerikan som skjuter ner Kamikazepiloter från Nagasaki KASTAD
+När ens plan går sönder så kan man landa på på ett fiendeplan och hijack:a det för att få tillbaka ett liv. AFG
 
-
+### Steampunk Skepp i Vietnam
+Namnförslag:
+1: Steampunk Napalm A
+2: Gears and Punks G
+3:  F
+4: Gears and Napalm AG
+5: 
 ***
