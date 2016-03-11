@@ -55,15 +55,15 @@ When it comes to enemies' projectiles, they have a detection field in front of t
 
 ### List of Power-ups
 What would a Space Shooter be without Power-ups? Boring, that's what. Classes for the Power-ups is not completely out of the question incase some upgrades should be obtained later on in the game or after a certain point detection. They could be divided into "Regular Power-ups" and "Strong" or "Better Power-ups". So here is a list of possible and classic Power-ups:
-* Faster Projectiles - speeds up the travel speed of your projectiles
+* Faster Projectiles - speeds up the travel speed of your projectiles.
 
-* Faster Firerate - speeds up your shots per minute ratio
+* Faster Firerate - speeds up your shots per minute ratio.
 
-* Bigger Shots - Inflates your projectiles to be able to reach unaligned enemies or even take out several at a time
+* Bigger Shots - Inflates your projectiles to be able to reach unaligned enemies or even take out several at a time.
 
-* Speed Up - Making the player faster is mandatory for dodging tricky enemy projectiles (maybe a scripted event is at hand where the player is given the "Speed Up" Power-up to avoid a scripted barrage of enemies who shoot fast or in patterns
+* Speed Up - Making the player faster is mandatory for dodging tricky enemy projectiles (maybe a scripted event is at hand where the player is given the "Speed Up" Power-up to avoid a scripted barrage of enemies who shoot fast or in patterns.)
 
-* Shields - If dodging is not an option or the player just doesn't want to take a hit, this shield would allow the player to take a fair amount of hits before fading
+* Shields - If dodging is not an option or the player just doesn't want to take a hit, this shield would allow the player to take a fair amount of hits before fading.
 
 * Cluster Shots - You can't hit your enemies then what you're missing is more projectiles. Cluster shots would mean having the player, for limited amounts of fires, flood the screen with projectiles that's good for you and bad for them.
 
