@@ -91,11 +91,13 @@ What would a Space Shooter be without Power-ups? Boring, that's what. Classes fo
 ### Steampunk Skepp i Vietnam
 Namnförslag:
 1.  Steampunk Napalm A
+
 2.  Gears and Punks G
-3.  F
-4.  Gears and Napalm AG
-5.  Crackerworth's Incredible Flying Machine! IN VIETNAM!! G
-6.  Crackerworth's Cambodia G
-7.  Steampunk Napalm A
-8. 
+
+3.  Gears and Napalm AG
+
+4.  Crackerworth's Incredible Flying Machine! IN VIETNAM!! G
+
+5.  Crackerworth's Cambodia G
+
 ***
