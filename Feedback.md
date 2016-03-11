@@ -15,5 +15,5 @@ Introduce the project better with a name, genre, project, demographic, purpose a
 2. Testing the addictiveness and the gameplay of the game is very important, because you need to know what works and what doesn't.
 3. Don't look down as much during presentation.
 4. Don't stand behind the computer as much during presentation.
-5. The screensize can be a huge con when implementing to the mobile device.
+5. The screen size can be a huge con when implementing to the mobile device.
 6. Some people start developing on the mobile and scale it up to the computer later.
